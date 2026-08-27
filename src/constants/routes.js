@@ -1,0 +1,17 @@
+export const ROUTES = {
+  LOGIN: '/login',
+  REGISTER: '/register',
+  FORGOT_PASSWORD: '/forgot-password',
+  VERIFY_EMAIL: '/verify-email',
+  DASHBOARD_HOME: '/dashboard',
+  DASHBOARD_VIEW: '/dashboard/:id',
+  CHAT: '/chat',
+  CAMPAIGN_ANALYTICS: '/analytics/campaigns',
+  CHANNEL_ANALYTICS: '/analytics/channels',
+  CUSTOMER_ANALYTICS: '/analytics/customers',
+  DATA_UPLOAD: '/upload',
+  WORKSPACE_SETTINGS: '/workspace/settings',
+  USER_MANAGEMENT: '/workspace/users',
+  JOIN_WORKSPACE: '/join-workspace',
+  SENT_INVITES: '/workspace/sent-invites',
+};
