@@ -11,7 +11,7 @@ export const EmptyState = ({
   const IconComponent = LucideIcons[icon] || LucideIcons.FileQuestion;
 
   return (
-    <div className="flex flex-col items-center justify-center text-center p-8 border border-dashed border-slate-200 rounded-xl bg-slate-50/30 min-h-[300px]">
+    <div className="flex flex-col items-center justify-center text-center p-8 border border-dashed border-slate-200 rounded-xl bg-slate-50/30 min-h-75">
       <div className="p-3.5 bg-slate-100 rounded-full text-slate-400 mb-4 border border-slate-200/50">
         <IconComponent className="h-6 w-6" />
       </div>

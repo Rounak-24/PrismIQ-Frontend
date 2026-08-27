@@ -8,7 +8,7 @@ import LoadingSpinner from '../../components/shared/LoadingSpinner';
 import ConfirmDialog from '../../components/shared/ConfirmDialog';
 import Modal from '../../components/ui/Modal';
 import Input from '../../components/ui/Input';
-import { History, MessageSquare, FileDatabase, RefreshCw } from 'lucide-react';
+import { History, MessageSquare, Database, RefreshCw } from 'lucide-react';
 import Button from '../../components/ui/Button';
 import useAuthStore from '../../store/authStore';
 import useChatStore from '../../store/chatStore';
@@ -245,8 +245,8 @@ export const ChatPage = () => {
             
             {/* File Scoped Context Indicator */}
             {activeSessionObj?.supabaseFileName && (
-              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-emerald-100 bg-emerald-50 text-[10px] font-bold text-emerald-700 animate-pulse shrink-0 truncate max-w-[200px] md:max-w-sm">
-                <FileDatabase className="h-3 w-3 text-emerald-600" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-emerald-100 bg-emerald-50 text-[10px] font-bold text-emerald-700 animate-pulse shrink-0 truncate max-w-50 md:max-w-sm">
+                <Database className="h-3 w-3 text-emerald-600" />
                 <span className="truncate">Scoped to: {activeSessionObj.title}</span>
               </span>
             )}

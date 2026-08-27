@@ -25,7 +25,7 @@ export class ErrorBoundary extends React.Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div className="flex flex-col items-center justify-center p-8 border border-rose-100 rounded-xl bg-rose-50/20 text-center min-h-[300px] w-full">
+        <div className="flex flex-col items-center justify-center p-8 border border-rose-100 rounded-xl bg-rose-50/20 text-center min-h-75 w-full">
           <div className="p-3 bg-rose-50 text-rose-600 rounded-full mb-4 border border-rose-100/50">
             <AlertCircle className="h-6 w-6" />
           </div>

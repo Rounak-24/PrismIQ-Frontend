@@ -199,7 +199,7 @@ export const SentInvitesPage = () => {
 
   if (role !== 'Admin') {
     return (
-      <div className="flex flex-col items-center justify-center p-8 text-center h-[300px]">
+      <div className="flex flex-col items-center justify-center p-8 text-center h-75">
         <ShieldAlert className="h-10 w-10 text-rose-500 mb-3" />
         <h3 className="text-sm font-bold text-slate-800 mb-1">Access Denied</h3>
         <p className="text-xs text-slate-400 font-semibold mb-4">

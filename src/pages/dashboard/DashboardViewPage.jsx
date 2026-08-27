@@ -52,7 +52,7 @@ export const DashboardViewPage = () => {
 
   if (error || !activeDashboard) {
     return (
-      <div className="flex flex-col items-center justify-center p-8 text-center h-[300px]">
+      <div className="flex flex-col items-center justify-center p-8 text-center h-75">
         <h3 className="text-sm font-bold text-slate-800 mb-1">Dashboard Not Found</h3>
         <p className="text-xs text-slate-400 font-semibold mb-4">
           The dashboard may have been deleted or the link is invalid.

@@ -17,7 +17,7 @@ export const ChartRenderer = ({
 }) => {
   if (!data || data.length === 0) {
     return (
-      <div className="w-full flex items-center justify-center border border-slate-100 rounded-xl bg-slate-50/50 h-[300px]">
+      <div className="w-full flex items-center justify-center border border-slate-100 rounded-xl bg-slate-50/50 h-75">
         <div className="flex flex-col items-center gap-2 text-slate-400">
           <AlertCircle className="h-5 w-5" />
           <span className="text-xs font-semibold uppercase tracking-wider">No chart data available</span>
@@ -41,7 +41,7 @@ export const ChartRenderer = ({
       return <FunnelChart data={data} xKey={xKey} yKey={yKey} title={title} height={height} />;
     default:
       return (
-        <div className="w-full flex items-center justify-center border border-rose-100 rounded-xl bg-rose-50/30 h-[300px] text-center p-4">
+        <div className="w-full flex items-center justify-center border border-rose-100 rounded-xl bg-rose-50/30 h-75 text-center p-4">
           <div className="flex flex-col items-center gap-1.5 text-rose-500">
             <AlertCircle className="h-5 w-5" />
             <span className="text-xs font-bold uppercase tracking-wider">Unsupported Chart Type</span>

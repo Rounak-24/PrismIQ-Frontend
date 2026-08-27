@@ -269,7 +269,7 @@ export const AppLayout = () => {
         <Topbar onMenuToggle={() => setIsSidebarOpen(true)} />
         <main className="flex-1 p-6 md:p-8 max-w-7xl w-full mx-auto animate-in fade-in duration-300 relative">
           {activeWorkspace?.status === 'Inactive' || activeWorkspace?.status === 'inactive' ? (
-            <div className="flex flex-col items-center justify-center p-8 text-center h-[400px]">
+            <div className="flex flex-col items-center justify-center p-8 text-center h-100">
               <ShieldAlert className="h-16 w-16 text-rose-500 mb-4 animate-pulse" />
               <h2 className="text-lg font-black text-slate-800 mb-2">Access Restricted</h2>
               <p className="text-sm text-slate-500 font-semibold mb-6 max-w-md">

@@ -67,7 +67,7 @@ export const FileUploadZone = ({ onUpload, isUploading, progress }) => {
         onDragLeave={handleDrag}
         onDrop={handleDrop}
         onClick={triggerFileSelect}
-        className={`w-full border-2 border-dashed rounded-2xl p-8 flex flex-col items-center justify-center text-center cursor-pointer select-none transition-all min-h-[260px] ${
+        className={`w-full border-2 border-dashed rounded-2xl p-8 flex flex-col items-center justify-center text-center cursor-pointer select-none transition-all min-h-65 ${
           isDragActive
             ? 'border-indigo-600 bg-indigo-50/20'
             : 'border-slate-200 hover:border-indigo-500 hover:bg-slate-50/40 bg-white'

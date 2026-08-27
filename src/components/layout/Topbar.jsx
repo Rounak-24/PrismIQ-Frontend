@@ -276,7 +276,7 @@ export const Topbar = ({ onMenuToggle }) => {
             onClick={() => setIsWorkspaceOpen(!isWorkspaceOpen)}
             className="flex items-center gap-2 px-3 py-1.5 hover:bg-slate-50 rounded-lg text-left transition-colors border border-slate-200/60"
           >
-            <div className="flex flex-col gap-0.5 max-w-[150px] md:max-w-[200px]">
+            <div className="flex flex-col gap-0.5 max-w-37.5 md:max-w-50">
               <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">
                 Workspace
               </span>
@@ -317,7 +317,7 @@ export const Topbar = ({ onMenuToggle }) => {
                             : 'text-slate-600'
                         }`}
                       >
-                        <span className="truncate max-w-[120px]">{ws.name}</span>
+                        <span className="truncate max-w-30">{ws.name}</span>
                         {isSelected && <Check className="h-3.5 w-3.5 text-indigo-600 shrink-0" />}
                       </button>
                       
