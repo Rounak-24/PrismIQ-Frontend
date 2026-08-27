@@ -292,7 +292,7 @@ export const ChatPage = () => {
       <Modal isOpen={isPromptOpen} onClose={() => setIsPromptOpen(false)} title="Initialize File Query Session">
         <form onSubmit={handleCreateFileSession} className="flex flex-col gap-4">
           <div className="bg-slate-50 border border-slate-100 rounded-xl p-3.5 flex items-start gap-2.5">
-            <FileDatabase className="h-5 w-5 text-indigo-600 shrink-0 mt-0.5" />
+            <Database className="h-5 w-5 text-indigo-600 shrink-0 mt-0.5" />
             <div className="flex flex-col gap-0.5">
               <span className="text-xs font-black text-slate-700">Target File Scoped Context</span>
               <span className="text-[10px] font-semibold text-slate-400 truncate max-w-xs">{fileToQuery?.fileName}</span>
